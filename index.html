@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="contact-container">
+        <header>
+            <h1>Get in Touch</h1>
+            <p>Fill out the form below to contact us</p>
+        </header>
+
+        <form class="contact-form">
+            <div class="input-row">
+                <div class="input-group">
+                    <span class="icon">👤</span>
+                    <input type="text" placeholder="Name" required>
+                </div>
+                <div class="input-group">
+                    <span class="icon">📧</span>
+                    <input type="email" placeholder="Email" required>
+                </div>
+            </div>
+
+            <div class="input-row">
+                <div class="input-group">
+                    <span class="icon">📞</span>
+                    <input type="tel" placeholder="Phone (optional)">
+                </div>
+                <div class="input-group">
+                    <span class="icon">🏷️</span>
+                    <input type="text" placeholder="Subject">
+                </div>
+            </div>
+
+            <div class="input-group full-width">
+                <span class="icon top">💬</span>
+                <textarea placeholder="Your Message" rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="send-btn">
+                Send Message <span>➤</span>
+            </button>
+        </form>
+
+        <footer class="contact-info">
+            <div class="info-item">📍 123 Main Street, City, Country</div>
+            <div class="info-item">✉️ contact@example.com</div>
+            <div class="info-item">📞 +1 234 567 8900</div>
+        </footer>
+    </div>
+</body>
+
+</html>
